@@ -1,0 +1,1 @@
+Frigate NVR on Jetson Nano esp behind tf GFW.
